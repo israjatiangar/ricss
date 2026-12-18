@@ -290,13 +290,20 @@
 		background: var(--ri-card-background);
 		border: var(--ri-border);
 		border-radius: var(--ri-border-radius);
-		display: flex;
-		flex-direction: column;
-		gap: var(--ri-spacing);
 		padding: var(--ri-spacing);
+		> * + * {
+			margin-start-block: var(--ri-spacing);
+		}
 	}
 	fieldset {
 		margin-block-start: 1lh;
+	}
+	input:is([type='radio'], [type='checkbox']) {
+		display: inline;
+		scale: 1.4;
+	}
+	label:has(input:is([type='radio'], [type='checkbox'])) {
+		display: block;
 	}
 	legend {
 		background: inherit;
@@ -343,9 +350,6 @@
 		color: var(--ri-text);
 		font: inherit;
 		font-size: inherit;
-		label > & {
-			margin-top: 1rem;
-		}
 	}
 	button,
 	input::file-selector-button,
@@ -382,7 +386,6 @@
 		[type='checkbox'],
 		[type='color'],
 		[type='radio'],
-		[type='range'],
 		[type='reset'],
 		[type='submit']
 	) {
@@ -401,7 +404,6 @@
 			border-radius: var(--ri-border-radius);
 		}
 	}
-
 	article,
 	aside,
 	details,

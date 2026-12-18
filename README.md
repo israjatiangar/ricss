@@ -1,6 +1,6 @@
 # 🍚 Ri CSS
 
-Pronounced like _recess_, this is a minimal, quazi-classless CSS framework\
+Pronounced like _recess_, this is a minimal, quasi-classless CSS framework\
 that gives you a break from writing CSS.
 
 A stylesheet you can set and forget, so you can focus on building your actual
