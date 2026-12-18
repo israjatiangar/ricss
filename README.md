@@ -32,6 +32,13 @@ Made with Pure CSS (It's more than good nowadays)
 - **CSS variables:** Easy to override (_I did it, and so can you!_)
 - **Lightweight:** All that goodies under 9kb (_Non-minified_).
 
+## Built with Ri CSS
+
+- [ricast](https://github.com/israjatiangar/ricast/ "Link to ricast's Github Repo") -
+  A weather forecast app
+- [israjatiangar.github.io](https://israjatiangar.github.io/ 'Link to my Website') -
+  My Personal Website
+
 ## Should you use it
 
 Why not? Its free!
